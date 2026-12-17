@@ -1,0 +1,143 @@
+/* Власний дизайн спортивного блогу SportPulse (Варіант 14: Спорт) */
+:root {
+    --sport-dark: #0f172a;
+    --sport-navy: #1e293b;
+    --sport-accent: #10b981;
+    --sport-accent-hover: #059669;
+    --sport-orange: #f97316;
+    --sport-bg: #f1f5f9;
+}
+
+body {
+    background-color: var(--sport-bg);
+    color: #1e293b;
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.navbar-sport {
+    background: linear-gradient(135deg, var(--sport-dark) 0%, var(--sport-navy) 100%);
+    border-bottom: 3px solid var(--sport-accent);
+}
+
+.navbar-sport .navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #ffffff !important;
+}
+
+.navbar-sport .navbar-brand span {
+    color: var(--sport-accent);
+}
+
+.hero-sport {
+    background: linear-gradient(120deg, #0f172a 0%, #1e3a8a 60%, #065f46 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.15);
+}
+
+.card-sport {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-sport:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.card-sport-img {
+    height: 210px;
+    object-fit: cover;
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+
+.badge-sport-cat {
+    background-color: var(--sport-accent);
+    color: #ffffff;
+    font-weight: 600;
+    padding: 0.4em 0.75em;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.badge-sport-tag {
+    background-color: #334155;
+    color: #f8fafc;
+    text-decoration: none;
+    padding: 0.35em 0.65em;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    display: inline-block;
+    margin: 2px;
+}
+
+.badge-sport-tag:hover {
+    background-color: var(--sport-orange);
+    color: #ffffff;
+}
+
+.btn-sport {
+    background-color: var(--sport-accent);
+    border-color: var(--sport-accent);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.btn-sport:hover {
+    background-color: var(--sport-accent-hover);
+    border-color: var(--sport-accent-hover);
+    color: #ffffff;
+}
+
+.star-rating-group label {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    margin-right: 6px;
+    font-weight: 600;
+}
+
+.star-rating-group input:checked + span {
+    color: #f59e0b;
+}
+
+/* Контрастні картки відгуків та відповідей */
+.review-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #f1f5f9;
+}
+
+.review-reply-card {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+.review-author {
+    color: #ffffff;
+    font-size: 1.02rem;
+}
+
+.review-date {
+    color: #94a3b8;
+}
+
+.review-text {
+    color: #e2e8f0;
+}
+
+.footer-sport {
+    background-color: var(--sport-dark);
+    color: #94a3b8;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+    border-top: 3px solid var(--sport-accent);
+}

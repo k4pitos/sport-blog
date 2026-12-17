@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "post_id": 1,
+        "parent_id": null,
+        "author_name": "Андрій Коваленко",
+        "rating": 5,
+        "rating_category": "висока",
+        "comment_text": "Дуже змістовний тактичний аналіз, особливо сподобався розбір пресингу у центральній зоні!",
+        "status": "preliminary_check_passed",
+        "moderation_message": "Відгук пройшов попередню автоматизовану перевірку.",
+        "created_at": "2026-11-10 18:15:00"
+    },
+    {
+        "id": 2,
+        "post_id": 4,
+        "parent_id": null,
+        "author_name": "Дмитро",
+        "rating": 5,
+        "rating_category": "висока",
+        "comment_text": "Дуже цікавий пост!",
+        "status": "preliminary_check_passed",
+        "moderation_message": "Відгук пройшов попередню автоматизовану перевірку. Зверніть увагу: перевірка за списком слів є базовим фільтром і не означає остаточного схвалення до публікації.",
+        "created_at": "2026-11-24 22:58:52"
+    }
+]
